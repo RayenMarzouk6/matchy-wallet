@@ -1,5 +1,5 @@
 # Matchy+ Wallet
-
+<img src="screenshots/logo.png" alt="Matchy+ Logo" style="width: 100px; height: auto;">
 A full-stack wallet management application developed as part of the **Matchy+ PFE Technical Test — PFE-TECH-07**.
 
 The application allows users to manage a virtual wallet, recharge their cash balance, convert cash into reward points, perform purchases using either currency, and track their transaction history.
@@ -7,7 +7,7 @@ The application allows users to manage a virtual wallet, recharge their cash bal
 ---
 
 ## 1. Project Overview
-
+<img src="screenshots/interface.png" alt="Matchy+ Logo">
 Matchy+ Wallet provides a simple interface for managing two types of balances:
 
 - **Cash Balance:** A wallet balance represented in millimes.
@@ -405,6 +405,8 @@ The main scenarios covered during development include:
 
 Automated test coverage was not implemented within the available development time.
 
+<img src="screenshots/insomnia.png" alt="Matchy+ Logo">
+
 ---
 
 ## 9. UI Design and AI Usage Disclosure
@@ -492,5 +494,7 @@ Although the main wallet functionalities are implemented, several improvements c
 Cloud Computing & DevOps Student | Software Developer  
 LinkedIn: https://www.linkedin.com/in/rayen-marzouk-109a3226a/
 Youtube: https://www.youtube.com/@MarzoukRayen
+
+<img src="screenshots/assets.png" alt="Matchy+ Logo">
 
 Thank you for reviewing Matchy+ Wallet.
