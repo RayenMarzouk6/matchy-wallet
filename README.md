@@ -455,7 +455,7 @@ Visual Studio Code was used as the main development environment.
 
 | Date | Time | Activity |
 |---|---|---|
-| December 21, 2026 | 13:30 – 15:30 | Development and implementation |
+| December 21, 2026 | 10:30 – 15:30 | Development and implementation |
 
 **Total development time: 2 hours.**
 
