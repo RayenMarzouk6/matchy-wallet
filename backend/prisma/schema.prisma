@@ -1,0 +1,50 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+
+model Wallet {
+  id            String   @id @default("main")
+  cashBalance   Int      @default(0)
+  pointsBalance Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  ledger             Ledger[]
+  idempotencyRecords IdempotencyRecord[]
+}
+
+model Ledger {
+  id           Int      @id @default(autoincrement())
+  type         String
+  amount       Int
+  currency     String
+  balanceAfter Int
+
+  description String?
+  createdAt   DateTime @default(now())
+
+  walletId String
+  wallet   Wallet @relation(fields: [walletId], references: [id])
+
+  @@index([walletId, createdAt])
+}
+
+model IdempotencyRecord {
+  key          String   @id
+  requestHash  String
+  responseBody String
+  statusCode   Int
+  createdAt    DateTime @default(now())
+
+  walletId String
+  wallet   Wallet @relation(fields: [walletId], references: [id])
+}
