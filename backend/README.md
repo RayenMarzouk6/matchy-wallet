@@ -66,11 +66,11 @@ SQLite Database
 
 ### Use Case Diagram
 
-![UML Use Case Diagram](screenshots/UseCaseDiagram.png)
+![UML Use Case Diagram](../screenshots/UseCaseDiagram.png)
 
 ### Database Class Diagram
 
-![UML Class Diagram](screenshots/UMLClassDiagram.png)
+![UML Class Diagram](../screenshots/UMLClassDiagram.png)
 
 ## 5. Database Design
 
